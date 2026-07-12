@@ -8,13 +8,13 @@
 (function () {
   'use strict';
 
-  // Brand re-tint (dark warm "liquid color"): ink base, espresso mid,
-  // bronze light, cream foam. Override on the element with data-* attrs.
+  // Original handoff palette (dark teal water). Override on the element
+  // with data-deep / data-mid / data-light / data-foam attrs.
   var BRAND = {
-    deep:  '#1A1512', // --ink
-    mid:   '#2B2320', // --espresso
-    light: '#946B34', // --bronze-deep
-    foam:  '#EFE7DB'  // --cream
+    deep:  '#050d0e', // near-black teal
+    mid:   '#173330', // mid teal-green
+    light: '#3f6b60', // muted green-grey
+    foam:  '#9fc2b6'  // pale foam highlight
   };
 
   var VSRC =
