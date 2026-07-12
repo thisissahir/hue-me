@@ -1,0 +1,24 @@
+# Normalize line endings: store text as LF in the repo, check out native.
+* text=auto
+
+# Explicit text types
+*.html  text
+*.css   text
+*.js    text
+*.txt   text
+*.xml   text
+*.json  text
+*.md    text
+
+# Binary assets — never touch line endings
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.webp  binary
+*.avif  binary
+*.gif   binary
+*.svg   text
+*.ico   binary
+*.woff  binary
+*.woff2 binary
+*.zip   binary
