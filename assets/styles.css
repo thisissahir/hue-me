@@ -246,7 +246,7 @@ section{position:relative}
 .hours-list{list-style:none}
 .hours-list li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
 .hours-list li span:first-child{letter-spacing:.06em}
-.hours-list li.closed span:last-child{color:var(--bronze-deep);font-style:italic}
+.hours-list li.closed span:last-child{color:var(--bronze-deep);font-family:var(--serif);font-style:italic}
 .hours-list li.today{font-weight:500}
 .policy{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:40px}
 .policy h3{font-family:var(--display);font-size:24px;margin-bottom:16px}
@@ -302,6 +302,30 @@ section{position:relative}
   padding:12px 16px;background:rgba(43,35,32,.96);backdrop-filter:blur(8px);
 }
 .sticky-book .btn{width:100%;justify-content:center}
+
+/* ---------- Water-waves backdrop ---------- */
+.wave-layer{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--espresso)}
+.wave-layer canvas{position:absolute;inset:0;width:100%;height:100%}
+.wave-layer::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(26,21,18,.58) 0%,rgba(26,21,18,.40) 42%,rgba(26,21,18,.74) 100%);}
+
+/* Any section carrying the water backdrop: dark surface, light content */
+.on-wave{position:relative;background:var(--espresso);color:var(--ivory);overflow:hidden}
+.on-wave > .wrap{position:relative;z-index:1}
+.on-wave .eyebrow{color:var(--caramel)}
+.on-wave h1,.on-wave h2{color:var(--ivory)}
+.on-wave h1 em,.on-wave h2 em{color:var(--caramel)}
+.on-wave .btn-solid{background:var(--ivory);color:var(--espresso);border-color:var(--ivory)}
+.on-wave .btn-solid:hover{background:var(--caramel);border-color:var(--caramel);color:var(--espresso)}
+.on-wave .btn-outline{border-color:rgba(246,241,234,.5);color:var(--ivory)}
+.on-wave .btn-outline:hover{background:var(--ivory);color:var(--espresso);border-color:var(--ivory)}
+.hero.on-wave .hero-sub{color:rgba(246,241,234,.82)}
+.hero.on-wave .hero-meta .stat b{color:var(--ivory)}
+.hero.on-wave .hero-meta .stat span{color:rgba(246,241,234,.72)}
+.page-hero.on-wave{background:var(--espresso)}
+.page-hero.on-wave p{color:rgba(246,241,234,.82)}
+.on-wave .svc-card .num{color:var(--caramel)}
+.on-wave .section-head p{color:rgba(246,241,234,.78)}
 
 /* ---------- Reveal animation ---------- */
 .reveal{opacity:0;transform:translateY(28px);transition:.9s cubic-bezier(.2,.7,.3,1)}

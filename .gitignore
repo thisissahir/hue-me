@@ -1,0 +1,4 @@
+# Design handoff bundles & scratch assets (not part of the built site)
+*.zip
+nail spa.jpeg
+_wavetmp/
