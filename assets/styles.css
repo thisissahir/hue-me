@@ -76,16 +76,21 @@ h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.01em}
   backdrop-filter:blur(12px);
   padding:14px 0;box-shadow:0 1px 0 var(--line);
 }
+/* Scrolled onto the light ivory bar: flip nav back to dark text */
+.site-header.scrolled .brand{color:var(--espresso)}
+.site-header.scrolled .nav-links a{color:var(--espresso)}
+.site-header.scrolled .nav-phone{color:var(--mocha)}
+.site-header.scrolled .burger span{background:var(--espresso)}
 .nav{display:flex;align-items:center;justify-content:space-between}
 .brand{
   font-family:var(--display);font-size:26px;letter-spacing:.02em;
-  color:var(--espresso);line-height:1;
+  color:var(--ivory);line-height:1;
 }
-.brand span{color:var(--bronze-deep)}
+.brand span{color:var(--caramel)}
 .nav-links{display:flex;align-items:center;gap:38px;list-style:none}
 .nav-links a{
-  font-size:13px;letter-spacing:.16em;text-transform:uppercase;
-  position:relative;padding:4px 0;color:var(--espresso);
+  font-size:15px;letter-spacing:.16em;text-transform:uppercase;
+  position:relative;padding:4px 0;color:var(--ivory);
 }
 .nav-links a::after{
   content:'';position:absolute;left:0;bottom:0;height:1px;width:0;
@@ -93,10 +98,10 @@ h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.01em}
 }
 .nav-links a:hover::after,.nav-links a.active::after{width:100%}
 .nav-cta{display:flex;align-items:center;gap:18px}
-.nav-phone{font-size:13px;letter-spacing:.08em;color:var(--mocha)}
+.nav-phone{font-size:14px;letter-spacing:.08em;color:rgba(246,241,234,.82)}
 .nav-book{padding:12px 24px;font-size:12px}
 .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
-.burger span{width:26px;height:2px;background:var(--espresso);transition:.3s}
+.burger span{width:26px;height:2px;background:var(--ivory);transition:.3s}
 
 /* mobile drawer */
 .mobile-menu{
